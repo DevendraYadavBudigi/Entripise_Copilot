@@ -1,0 +1,8 @@
+Company Reimbursement Policy
+Employees can claim reimbursement for approved business expenses.
+Expenses above 5000 require manager approval.
+Travel expenses must be submitted within 30 days.
+Meal expenses during approved business travel can be reimbursed up to 1500 per day.
+Employees must provide receipts for reimbursement.
+Personal expenses are not reimbursable.
+Reimbursement requests are normally processed within 7 working days.

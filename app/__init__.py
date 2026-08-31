@@ -1,0 +1,1 @@
+#For declaration of the app and its configuration
